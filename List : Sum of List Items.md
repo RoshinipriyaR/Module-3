@@ -9,22 +9,11 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-```
-# 1. Define a list of numbers
-numbers = [10, 20, 30, 40, 50]
 
-# 2. Use Python's built-in sum() function to calculate the total
-total = sum(numbers)
-
-# 3. Print the result
-print("The sum of all elements in the list is:", total)
-```
 <img width="369" height="90" alt="Screenshot 2026-12-10 105340" src="https://github.com/user-attachments/assets/b43bf291-f9a3-4fa0-9933-b1f431db543e" />
 
 ## Output
-```
-The sum of all elements in the list is: 150
-```
+
 <img width="208" height="68" alt="Screenshot 2026-12-10 105345" src="https://github.com/user-attachments/assets/e312cba6-3f74-4e03-be23-91d84eddd6e3" />
 
 
